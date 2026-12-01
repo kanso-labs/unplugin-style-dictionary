@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.88](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.87...unplugin-style-dictionary-v0.10.88) (2026-12-01)
+
+
+### Dependencies
+
+* update dependency @rspack/core to v2.3.5 ([#816](https://github.com/kanso-labs/unplugin-style-dictionary/issues/816)) ([7a39aa0](https://github.com/kanso-labs/unplugin-style-dictionary/commit/7a39aa06496653afb62ae3a16fc1914339bed58f))
+* update dependency rollup to v4.69.2 ([#817](https://github.com/kanso-labs/unplugin-style-dictionary/issues/817)) ([203c8ca](https://github.com/kanso-labs/unplugin-style-dictionary/commit/203c8cacac26052ab255d609ce3bc8927754a642))
+
 ## [0.10.87](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.86...unplugin-style-dictionary-v0.10.87) (2026-12-01)
 
 
