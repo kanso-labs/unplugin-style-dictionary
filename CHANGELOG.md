@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.10.89](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.88...unplugin-style-dictionary-v0.10.89) (2026-12-03)
+
+
+### Dependencies
+
+* update dependency @rspack/core to v2.3.6 ([#826](https://github.com/kanso-labs/unplugin-style-dictionary/issues/826)) ([3b3b671](https://github.com/kanso-labs/unplugin-style-dictionary/commit/3b3b671191d0235150bda65269b468d1387b372c))
+* update dependency rolldown to v1.4.0 ([#823](https://github.com/kanso-labs/unplugin-style-dictionary/issues/823)) ([3e30f8f](https://github.com/kanso-labs/unplugin-style-dictionary/commit/3e30f8fe0714d8c4d5310b5a6e80f155789722ad))
+* update dependency rollup to v4.69.3 ([#820](https://github.com/kanso-labs/unplugin-style-dictionary/issues/820)) ([5753878](https://github.com/kanso-labs/unplugin-style-dictionary/commit/5753878a2bf11007f1801b8c840ea7d6e6652856))
+* update dependency tsdown to v0.23.8 ([#821](https://github.com/kanso-labs/unplugin-style-dictionary/issues/821)) ([c1ab39d](https://github.com/kanso-labs/unplugin-style-dictionary/commit/c1ab39d8a46ca13a0c24e0c7b47359d9145cff68))
+* update dependency vite to v8.4.1 ([#822](https://github.com/kanso-labs/unplugin-style-dictionary/issues/822)) ([0b0d547](https://github.com/kanso-labs/unplugin-style-dictionary/commit/0b0d5476802efd0b439758867afa2b049e9efa34))
+
 ## [0.10.88](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.87...unplugin-style-dictionary-v0.10.88) (2026-12-01)
 
 
