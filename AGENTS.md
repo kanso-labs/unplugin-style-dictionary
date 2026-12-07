@@ -847,8 +847,8 @@ as soon as it is published, so a lone oxlint bump failed its lock update with
 `ERESOLVE`, left the lock stale, and every required check died at `npm ci`
 (#687). The plugin reads nothing of oxlint, only the rule lists it carries, so
 one a minor behind leaves on in ESLint at most a rule the newer oxlint also
-checks. The `oxlint` group in `.github/renovate.json` still bumps the two
-together once both are out.
+checks. The shared preset's `oxlint and oxfmt` group still bumps the two
+together once both are out, with oxfmt.
 
 **Config discovery reads a module, and reading a module runs it.** With no
 `config`, the root is searched for `sd.config.json`, `config.json`,
