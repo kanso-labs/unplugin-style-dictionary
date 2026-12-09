@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.93](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.92...unplugin-style-dictionary-v0.10.93) (2026-12-09)
+
+
+### Dependencies
+
+* update node.js to v26.15.0 ([#845](https://github.com/kanso-labs/unplugin-style-dictionary/issues/845)) ([9d263ba](https://github.com/kanso-labs/unplugin-style-dictionary/commit/9d263ba6c615267aa24df37ed83e0324fc7bdfe9))
+
 ## [0.10.92](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.91...unplugin-style-dictionary-v0.10.92) (2026-12-09)
 
 
