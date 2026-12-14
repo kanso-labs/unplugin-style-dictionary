@@ -1,6 +1,6 @@
 {
   "name": "@kanso-labs/unplugin-style-dictionary",
-  "version": "0.10.96",
+  "version": "0.10.97",
   "description": "Compile Style Dictionary design tokens ahead of your bundler (Vite, Rolldown, Rollup, Webpack or Rspack) from a single unplugin-based plugin, rebuilding on a token change under Vite's dev server and each bundler's watch mode",
   "keywords": [
     "unplugin",
@@ -95,8 +95,8 @@
     "globals": "17.15.0",
     "husky": "9.1.7",
     "lint-staged": "17.7.0",
-    "oxfmt": "0.83.0",
-    "oxlint": "1.98.0",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "publint": "0.3.25",
     "rimraf": "6.1.5",

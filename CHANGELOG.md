@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.97](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.96...unplugin-style-dictionary-v0.10.97) (2026-12-14)
+
+
+### Dependencies
+
+* update dependency vite to v8.4.3 ([#861](https://github.com/kanso-labs/unplugin-style-dictionary/issues/861)) ([2530d67](https://github.com/kanso-labs/unplugin-style-dictionary/commit/2530d67e42cd1c8e111bc1883b7b9aebf192f8d9))
+
 ## [0.10.96](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.95...unplugin-style-dictionary-v0.10.96) (2026-12-14)
 
 
