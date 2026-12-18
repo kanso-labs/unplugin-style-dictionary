@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.101](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.100...unplugin-style-dictionary-v0.10.101) (2026-12-18)
+
+
+### Dependencies
+
+* update dependency rollup to v5.0.4 ([#881](https://github.com/kanso-labs/unplugin-style-dictionary/issues/881)) ([1378ae4](https://github.com/kanso-labs/unplugin-style-dictionary/commit/1378ae48d35dd1517e19dfa6343a4a7c0b41e62d))
+
 ## [0.10.100](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.99...unplugin-style-dictionary-v0.10.100) (2026-12-18)
 
 
