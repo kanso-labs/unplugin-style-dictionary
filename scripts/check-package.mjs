@@ -40,7 +40,7 @@ const require = createRequire(import.meta.url)
  *   dependencies?: Record<string, string>
  *   engines?: { node?: string }
  *   peerDependencies?: Record<string, string>
- *   peerDependenciesMeta?: Record<string, { optional?: boolean }>
+ *   peerDependenciesMeta?: Partial<Record<string, { optional?: boolean }>>
  * }}
  */
 function readManifest(relativePath) {
