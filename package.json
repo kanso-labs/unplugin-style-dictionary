@@ -137,6 +137,9 @@
     }
   },
   "overrides": {
+    "@codecov/rollup-plugin": {
+      "rollup": "$rollup"
+    },
     "eslint-plugin-oxlint": {
       "oxlint": "$oxlint"
     }
