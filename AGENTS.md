@@ -850,6 +850,19 @@ one a minor behind leaves on in ESLint at most a rule the newer oxlint also
 checks. The shared preset's `oxlint and oxfmt` group still bumps the two
 together once both are out, with oxfmt.
 
+**`overrides` also points `@codecov/rollup-plugin`'s peer at the root's
+`rollup`.** Its 2.0.1, still the latest release, peers `rollup 3.x || 4.x`, so
+the rollup 5 bump (#875) failed Renovate's lock update with `ERESOLVE`. The
+plugin never imports rollup. It reads the finished bundle in `generateBundle`
+and records `this.meta.rollupVersion`, and here it runs inside tsdown, so it is
+handed rolldown's bundle and rolldown's fixed `"4.23.0"` whichever rollup is
+installed. rollup itself is only the suite's and the peer fixtures' bundler.
+Measured when the override went in: `dist/` built byte for byte the same under
+rollup 4.71.1 and 5.0.2, and `npm pack --dry-run` listed the same files at the
+same sizes, apart from `package.json`. **Remove the entry once
+`@codecov/rollup-plugin` accepts rollup 5.** No Codecov issue or pull request
+tracked that when it went in.
+
 **Config discovery reads a module, and reading a module runs it.** With no
 `config`, the root is searched for `sd.config.json`, `config.json`,
 `sd.config.js` and `sd.config.mjs`. A candidate is validated before it is
