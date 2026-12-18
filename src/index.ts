@@ -516,7 +516,8 @@ const writeFileAtomic: typeof fs.promises.writeFile = async (
   // A file handle or descriptor is already-open state that a rename cannot
   // stand in for, so only a path is written atomically.
   if (typeof file !== 'string') {
-    return fs.promises.writeFile(file, data, options)
+    await fs.promises.writeFile(file, data, options)
+    return
   }
 
   // Compared before anything is created, so a rebuild that renders what is
@@ -600,7 +601,8 @@ const copyFileAtomic: typeof fs.promises.copyFile = async (
   mode,
 ) => {
   if (typeof destination !== 'string' || excludesExisting(mode)) {
-    return fs.promises.copyFile(source, destination, mode)
+    await fs.promises.copyFile(source, destination, mode)
+    return
   }
 
   // A copy takes its source's mode, as `node:fs`'s own does, so only the
@@ -669,7 +671,8 @@ const cpAtomic: typeof fs.promises.cp = async (
     !walksCopy(options) ||
     isWithin(destination, source)
   ) {
-    return fs.promises.cp(source, destination, options)
+    await fs.promises.cp(source, destination, options)
+    return
   }
 
   // `cp` creates a missing parent, and the walk creates only what it copies.
