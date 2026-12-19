@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.102](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.101...unplugin-style-dictionary-v0.10.102) (2026-12-19)
+
+
+### Dependencies
+
+* update dependency tsdown to v0.23.11 ([#886](https://github.com/kanso-labs/unplugin-style-dictionary/issues/886)) ([3ab2661](https://github.com/kanso-labs/unplugin-style-dictionary/commit/3ab2661e5c8ebab23fe92a82965bac7e0fe58351))
+* update dependency webpack to v5.114.1 ([#883](https://github.com/kanso-labs/unplugin-style-dictionary/issues/883)) ([71f1385](https://github.com/kanso-labs/unplugin-style-dictionary/commit/71f138551a4098a9f2bfad5d696e95c7cb007634))
+
 ## [0.10.101](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.100...unplugin-style-dictionary-v0.10.101) (2026-12-18)
 
 
