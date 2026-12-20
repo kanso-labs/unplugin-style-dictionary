@@ -99,7 +99,7 @@
     "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.1.2000",
     "publint": "0.3.25",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "rolldown": "1.5.1",
     "rollup": "5.1.0",
     "semver": "7.8.6",
