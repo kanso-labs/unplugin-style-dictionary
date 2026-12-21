@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.103](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.102...unplugin-style-dictionary-v0.10.103) (2026-12-21)
+
+
+### Dependencies
+
+* update dependency rollup to v5.2.0 ([#895](https://github.com/kanso-labs/unplugin-style-dictionary/issues/895)) ([06319f5](https://github.com/kanso-labs/unplugin-style-dictionary/commit/06319f545ad54f37442abc44d9175d6e696cf89f))
+* update dependency vite to v8.4.5 ([#894](https://github.com/kanso-labs/unplugin-style-dictionary/issues/894)) ([401195d](https://github.com/kanso-labs/unplugin-style-dictionary/commit/401195d4b14a1710307d6a0e8b738b709168ce43))
+
 ## [0.10.102](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.101...unplugin-style-dictionary-v0.10.102) (2026-12-20)
 
 
