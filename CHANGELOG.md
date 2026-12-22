@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.104](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.103...unplugin-style-dictionary-v0.10.104) (2026-12-22)
+
+
+### Dependencies
+
+* update dependency webpack to v5.114.2 ([#898](https://github.com/kanso-labs/unplugin-style-dictionary/issues/898)) ([d578dae](https://github.com/kanso-labs/unplugin-style-dictionary/commit/d578dae6b341f6eabf24e10a844fc728c35db584))
+
 ## [0.10.103](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.102...unplugin-style-dictionary-v0.10.103) (2026-12-21)
 
 
