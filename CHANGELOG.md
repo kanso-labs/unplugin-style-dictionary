@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.10.106](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.105...unplugin-style-dictionary-v0.10.106) (2026-12-24)
+
+
+### Dependencies
+
+* update dependency rolldown to v1.6.0 ([#907](https://github.com/kanso-labs/unplugin-style-dictionary/issues/907)) ([5e11ff3](https://github.com/kanso-labs/unplugin-style-dictionary/commit/5e11ff31475f8f5e7e9b6ed9e6a4f5348a33c045))
+* update dependency tsdown to v0.23.12 ([#905](https://github.com/kanso-labs/unplugin-style-dictionary/issues/905)) ([bda17fc](https://github.com/kanso-labs/unplugin-style-dictionary/commit/bda17fc6cf2c128c29dc6e6288bfa946a1211659))
+* update dependency vite to v8.4.6 ([#909](https://github.com/kanso-labs/unplugin-style-dictionary/issues/909)) ([86a8fb2](https://github.com/kanso-labs/unplugin-style-dictionary/commit/86a8fb2b569d29cc93f5ea77634dbeb940b759d4))
+* update dependency webpack to v5.114.3 ([#910](https://github.com/kanso-labs/unplugin-style-dictionary/issues/910)) ([02bc550](https://github.com/kanso-labs/unplugin-style-dictionary/commit/02bc5501924e16670cffec04307d2ebaa5c90e40))
+
 ## [0.10.105](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.104...unplugin-style-dictionary-v0.10.105) (2026-12-23)
 
 
