@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.108](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.107...unplugin-style-dictionary-v0.10.108) (2026-12-27)
+
+
+### Dependencies
+
+* update dependency tsdown to v0.23.13 ([#913](https://github.com/kanso-labs/unplugin-style-dictionary/issues/913)) ([5047866](https://github.com/kanso-labs/unplugin-style-dictionary/commit/50478661d3e4c5c0593f57154de199070b23d0d7))
+
 ## [0.10.107](https://github.com/kanso-labs/unplugin-style-dictionary/compare/unplugin-style-dictionary-v0.10.106...unplugin-style-dictionary-v0.10.107) (2026-12-25)
 
 
