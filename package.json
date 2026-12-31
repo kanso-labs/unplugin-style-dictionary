@@ -91,7 +91,7 @@
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "eslint-plugin-oxlint": "1.100.0",
-    "eslint-plugin-perfectionist": "5.14.0",
+    "eslint-plugin-perfectionist": "5.15.0",
     "globals": "17.15.1",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
